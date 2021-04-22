@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Interest Title</title>
+    <title>Interest Webpage</title>
   </head>
   <body style="background:#d6f5d6">. <!-- chose color from https://www.w3schools.com/colors/colors_picker.asp-->. 
     <!--what will happen if you added a ; after #d6f5d6 color? try it... -->
